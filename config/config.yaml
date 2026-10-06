@@ -1,0 +1,41 @@
+# Trading agent config
+
+exchange:
+  name: nobitex
+  base_url: https://api.nobitex.ir
+
+market:
+  symbol: BTC/USDT
+  timeframe: 1h
+
+trading:
+  mode: paper
+  max_position_hours: 8
+  max_daily_loss_pct: 0.05
+  max_position_pct_of_capital: 0.10
+  stop_loss_pct: 0.02
+  take_profit_pct: 0.05
+  max_leverage: 1
+
+execution:
+  slippage_pct: 0.0005
+  order_timeout_seconds: 30
+  paper_initial_capital: 10000.0
+
+models:
+  use_xgboost: true
+  use_lstm: false
+  retrain_every_trades: 50
+  train_window_rows: 500
+
+reasoning:
+  local_reasoning_enabled: true
+  confidence_threshold: 0.55
+
+journal:
+  db_path: trading_agent.db
+
+live:
+  api_key_env_var: NOBITEX_API_KEY
+  api_secret_env_var: NOBITEX_API_SECRET
+  test_mode: true

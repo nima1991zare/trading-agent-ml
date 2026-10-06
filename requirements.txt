@@ -1,0 +1,12 @@
+# Python project dependencies
+
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+xgboost>=2.1
+requests>=2.31
+PyYAML>=6.0
+python-dotenv>=1.0
+
+# Optional for local model experiments
+# torch>=2.2.0
