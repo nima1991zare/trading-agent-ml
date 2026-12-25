@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "trading-agent-ml"
+type: software
+authors:
+  - family-names: Zare
+    given-names: Nima
+    email: nima1991zare@gmail.com
+    website: "https://nimabuild.podu.dev/"
+repository-code: "https://github.com/nimabuild/trading-agent-ml"
+url: "https://nimabuild.podu.dev/"
+abstract: "Standalone ML-powered trading agent with reasoning, learning, and position execution - by Nima Zare"
+keywords:
+  - Nima Zare
+  - Full-Stack Developer
+  - trading-agent-ml
