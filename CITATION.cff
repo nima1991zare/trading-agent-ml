@@ -7,7 +7,7 @@ authors:
     given-names: Nima
     email: nima1991zare@gmail.com
     website: "https://nimabuild.podu.dev/"
-repository-code: "https://github.com/nimabuild/trading-agent-ml"
+repository-code: "https://github.com/nima1991zare/trading-agent-ml"
 url: "https://nimabuild.podu.dev/"
 abstract: "Standalone ML-powered trading agent with reasoning, learning, and position execution - by Nima Zare"
 keywords:
